@@ -9,7 +9,7 @@ Eight-bit quantization of a tiny wrist-inertial network for Parkinson's disease 
 In five runs, the batch normalization after each depthwise convolution had been disabled by a script error (21,841 instead of 22,737 parameters). These runs were superseded by the runs of the specified network in the main text and are listed here for completeness (Table~S1). In these runs, PTQ lost more than 0.05 AUROC in 9 of 25 fold-run units and QAT in none.
 
 \begin{table}[h]
-\caption{Within-fold clean AUROC of FP32 and mean difference from FP32 (worst fold) for the runs without BN after the depthwise convolutions, PD versus HC.}
+\caption{Within-fold clean AUROC of FP32 and mean difference from FP32 (worst fold) for the runs without batch normalization (BN) after the depthwise convolutions, Parkinson's disease (PD) versus healthy controls (HC). AUROC: area under the receiver operating characteristic curve. FP32: 32-bit floating-point model. PTQ: post-training quantization. QAT: quantization-aware training.}
 \centering\scriptsize\setlength{\tabcolsep}{2pt}
 \begin{tabular}{@{}lllccccc@{}}
 \toprule

@@ -6,7 +6,7 @@ Tạp chí: Biomedical Signal Processing and Control (Elsevier), loại bài Res
 ## File trong thư mục này
 | File | Tải lên mục | Ghi chú |
 |---|---|---|
-| `overleaf_bspc.zip` | — | Mở Overleaf → New Project → **Upload Project**, chọn compiler pdfLaTeX, Recompile. Đã thử biên dịch lại từ zip: 30 trang, không lỗi, không thiếu trích dẫn |
+| `overleaf_bspc.zip` | — | Mở Overleaf → New Project → **Upload Project**, chọn compiler pdfLaTeX, Recompile. Đã thử biên dịch lại từ zip: 34 trang, không lỗi, không thiếu trích dẫn |
 | `manuscript.pdf` | Manuscript | Nếu hệ thống đòi file nguồn, tải `main.tex`, `refs.bib` và các `Figure_*.pdf` (LaTeX source files) |
 | `Figure_1.pdf`, `Figure_2.pdf`, `Figure_3.pdf` | Figure | Dạng vector |
 | `highlights.docx` | Highlights | 5 ý, 69–82 ký tự |

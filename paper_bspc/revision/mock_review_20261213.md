@@ -38,3 +38,12 @@ Tác tử độc lập (vai Associate Editor BSPC, model Fable), chỉ được 
 - 5 công thức đánh số (1)–(5), mỗi công thức đều được trích trong bài.
 - 52 tài liệu tham khảo, 0 arXiv/preprint, **5 bài BSPC** (El Allam 2026, Magni 2026, Coyle-Asbil 2026, Ortone 2026, Xu 2026 CardioLike-Net). 10 mục không có DOI đều là kỷ yếu NeurIPS/ICML/MLSys hoặc bài năm 1979 vốn không có DOI.
 - Mọi con số trong văn xuôi cũ còn nguyên trong văn xuôi mới (kiểm bằng script); chỉ bỏ số của Zannat 2026.
+
+## Rà soát lần cuối (13/12, 17:30)
+- Bảng 1: bài Zhao (BIBM 2025) có chia theo người tham gia (4-fold mức subject) → sửa "n.r." thành "yes"; cột "INT8" đổi thành "Quantized" vì bài Xu chỉ nói "low-bit".
+- Định nghĩa chữ viết tắt ngay lần đầu trong thân bài (AUROC, int8, CI, SD, CNN, Bi-LSTM, FP32).
+- Mọi chú thích bảng/hình tự đứng được: thêm dòng chữ viết tắt cho 10 bảng, 3 hình và Bảng S1.
+- "Grey" → "Gray"; bỏ một trích dẫn không cần ở câu suy luận về min/max; sửa 2 đại từ treo.
+- Hình 3 chuyển về ngay sau đoạn trích đầu tiên (trang 18).
+- Cover letter: bỏ chữ "nested", ghi đủ tên trường; highlights: "INT8" → "int8" (73–82 ký tự).
+- Kiểm tra tự động: 34 trang, không trang nào có khoảng trắng lớn hay bảng tràn lề; 0 tham chiếu hỏng; tóm tắt 250 từ; 5 công thức; 52 tài liệu, 5 bài BSPC, 0 preprint.

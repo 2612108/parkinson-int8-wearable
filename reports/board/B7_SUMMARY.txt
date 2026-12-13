@@ -1,0 +1,9 @@
+# B7 SUMMARY — FP32 model reports/board/fp32_dstcn.tflite
+2026-12-13T12:05:38+07:00
+## nn
+#esp_nn=optimized
+#model_bytes=91164 arena_bytes=262144 arena_used=46536 arena_mem=internal in_bytes=6400 out_bytes=4
+#in_type=1 out_type=1
+#bitexact matched=4/50
+#latency_us mean=134315.2 p50=134315 p95=134318 min=134308 max=134326 n=100
+Total image size: 729510 bytes (.bin may be padded larger)

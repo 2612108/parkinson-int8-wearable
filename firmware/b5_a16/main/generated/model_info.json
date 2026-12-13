@@ -3,19 +3,14 @@
     "ADD",
     "CONV_2D",
     "DEPTHWISE_CONV_2D",
-    "DEQUANTIZE",
     "FULLY_CONNECTED",
-    "MEAN",
-    "QUANTIZE"
+    "MEAN"
   ],
   "in_dtype": "float32",
   "out_dtype": "float32",
   "tensor_dtypes": [
     "float32",
-    "int16",
-    "int32",
-    "int64",
-    "int8"
+    "int32"
   ],
   "input_shape": [
     1,
@@ -23,11 +18,11 @@
     1,
     8
   ],
-  "model_bytes": 58112,
+  "model_bytes": 91164,
   "n_test": 50,
   "ref_out_first": [
-    7.80424690246582,
-    4.180935859680176,
-    11.6025972366333
+    0.4237014949321747,
+    0.41635823249816895,
+    0.23148660361766815
   ]
 }

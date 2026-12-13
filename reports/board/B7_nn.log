@@ -1,0 +1,133 @@
+[0;32mI (113) esp_image: segment 1: paddr=00081a98 vaddr=3fc920ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x420073d9
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1870
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xc40
+load:0x403cb700,len:0x2ee8
+entry 0x403c8908
+[0;32mI (26) boot: ESP-IDF v5.3.2 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 16 2026 13:37:24[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (27) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (27) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (28) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (28) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+[0;32mI (28) boot: Partition Table:[0m
+[0;32mI (28) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (29) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (29) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (30) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (30) boot: End of partition table[0m
+[0;32mI (30) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=71a70h (465520) map[0m
+[0;32mI (113) esp_image: segment 1: paddr=00081a98 vaddr=3fc92000 size=02da4h ( 11684) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=00084844 vaddr=40374000 size=0b7d4h ( 47060) load[0m
+[0;32mI (126) esp_image: segment 3: paddr=00090020 vaddr=42000020 size=2fa18h (195096) map[0m
+[0;32mI (161) esp_image: segment 4: paddr=000bfa40 vaddr=4037f7d4 size=027a8h ( 10152) load[0m
+[0;32mI (169) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (170) boot: Disabling RNG early entropy source...[0m
+[0;32mI (170) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (171) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (171) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (171) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (171) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (172) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (172) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (172) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (173) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (173) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (173) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (174) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (174) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (174) esp_psram: Speed: 80MHz[0m
+[0;32mI (175) cpu_start: Multicore app[0m
+[0;32mI (588) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (597) cpu_start: Pro cpu start user code[0m
+[0;32mI (597) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (597) app_init: Application information:[0m
+[0;32mI (597) app_init: Project name:     b5_a16[0m
+[0;32mI (597) app_init: App version:      1[0m
+[0;32mI (597) app_init: Compile time:     Nov 16 2026 13:37:10[0m
+[0;32mI (598) app_init: ELF file SHA256:  731dd23f0...[0m
+[0;32mI (598) app_init: ESP-IDF:          v5.3.2[0m
+[0;32mI (598) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (598) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (598) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (598) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (599) heap_init: At 3FC958F0 len 00053E20 (335 KiB): RAM[0m
+[0;32mI (599) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (599) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (599) heap_init: At 600FE100 len 00001EE8 (7 KiB): RTCRAM[0m
+[0;32mI (600) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (601) spi_flash: detected chip: boya[0m
+[0;32mI (601) spi_flash: flash io: dio[0m
+[0;32mI (601) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (601) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (602) main_task: Started on CPU0[0m
+[0;32mI (612) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (612) main_task: Calling app_main()[0m
+#B5 BEGIN
+#chip cores=2 rev=2 cpu_mhz=240 psram_bytes=8388608 internal_free=375875
+#esp_nn=optimized
+#model_bytes=91164 arena_bytes=262144 arena_used=46536 arena_mem=internal in_bytes=6400 out_bytes=4
+#quant in_scale=0 in_zp=0 out_scale=0 out_zp=0
+#in_type=1 out_type=1
+idx,match,out
+0,0,63efd83e
+1,0,f02cd53e
+2,0,de0a6d3e
+3,0,121ac83e
+4,0,a36dda3e
+5,0,264adb3e
+6,0,f3c7d93e
+7,0,a863c93e
+8,0,ec32d73e
+9,0,e156c33e
+10,0,ca22da3e
+11,0,59f78d3d
+12,0,279fb43e
+13,0,7c36da3e
+14,0,d8651e3e
+15,0,ae79db3e
+16,1,de9eb03e
+17,0,4043db3e
+18,0,a3f4da3e
+19,0,bebac83e
+20,0,9246d63e
+21,0,5c6130be
+22,0,6948db3e
+23,0,9b021c3e
+24,1,f0bcd13e
+25,0,a1f0d23e
+26,0,a3159f3e
+27,0,18f0d03e
+28,0,1bbdd83e
+29,0,3924db3e
+30,1,c9f2d23e
+31,0,f3c0d23e
+32,0,90cad93e
+33,0,82a0d83e
+34,0,8f7adb3e
+35,0,660c623e
+36,0,a743c73e
+37,0,ad46c73e
+38,0,4e6ffe3d
+39,0,5a85db3e
+40,0,6897bc3e
+41,0,ab74db3e
+42,0,89c3d83e
+43,1,e20ad13e
+44,0,b253da3e
+45,0,0902d93e
+46,0,8fcbdb3e
+47,0,c3cc973e
+48,0,7d37c53e
+49,0,699ddb3e
+#bitexact matched=4/50
+#latency_us mean=134315.2 p50=134315 p95=134318 min=134308 max=134326 n=100
+#B5 END

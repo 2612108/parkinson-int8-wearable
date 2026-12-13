@@ -1,0 +1,33 @@
+{
+  "kv": {
+    "cores": "2",
+    "rev": "2",
+    "cpu_mhz": "240",
+    "psram_bytes": "8388608",
+    "internal_free": "375875",
+    "esp_nn": "optimized",
+    "model_bytes": "91164",
+    "arena_bytes": "262144",
+    "arena_used": "46536",
+    "arena_mem": "internal",
+    "in_bytes": "6400",
+    "out_bytes": "4",
+    "in_scale": "0",
+    "in_zp": "0",
+    "out_scale": "0",
+    "out_zp": "0",
+    "in_type": "1",
+    "out_type": "1",
+    "matched": "4/50",
+    "mean": "134315.2",
+    "p50": "134315",
+    "p95": "134318",
+    "min": "134308",
+    "max": "134326",
+    "n": "100"
+  },
+  "n_rows": 50,
+  "n_match_rows": 4,
+  "errors": [],
+  "completed": true
+}

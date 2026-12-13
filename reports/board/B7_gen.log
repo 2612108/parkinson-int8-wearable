@@ -1,0 +1,28 @@
+{
+  "ops": [
+    "ADD",
+    "CONV_2D",
+    "DEPTHWISE_CONV_2D",
+    "FULLY_CONNECTED",
+    "MEAN"
+  ],
+  "in_dtype": "float32",
+  "out_dtype": "float32",
+  "tensor_dtypes": [
+    "float32",
+    "int32"
+  ],
+  "input_shape": [
+    1,
+    200,
+    1,
+    8
+  ],
+  "model_bytes": 91164,
+  "n_test": 50,
+  "ref_out_first": [
+    0.4237014949321747,
+    0.41635823249816895,
+    0.23148660361766815
+  ]
+}

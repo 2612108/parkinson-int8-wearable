@@ -1,0 +1,104 @@
+[{"stream_name":"stderr","time":10.396045994,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.396108156,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.396131128,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.396136223,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.381881863,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.381928683,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.381933001,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.381936469,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":12.840432353,"data":"/kaggle/working\n"}
+,{"stream_name":"stdout","time":14.932529238,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\r\n"}
+,{"stream_name":"stdout","time":14.932574394,"data":"I0000 00:00:1797138550.558870      38 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\r\n"}
+,{"stream_name":"stdout","time":32.788013535,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\r\n"}
+,{"stream_name":"stdout","time":32.788050923,"data":"I0000 00:00:1797138568.435472      38 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\r\n"}
+,{"stream_name":"stdout","time":45.348629219,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":45.34867213,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":45.348679116,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":45.868365911,"data":"\u001b[0mWriting src/monipar_io.py\n"}
+,{"stream_name":"stdout","time":45.883913332,"data":"Writing src/evalkit.py\n"}
+,{"stream_name":"stdout","time":45.898477757,"data":"Writing src/pads_io.py\n"}
+,{"stream_name":"stdout","time":45.914435326,"data":"Writing src/features.py\n"}
+,{"stream_name":"stdout","time":45.954468326,"data":"Writing scripts/p56x_quant_extra.py\n"}
+,{"stream_name":"stdout","time":45.988489184,"data":"55b4ee07281c33189ef8a4f8f996e78d  scripts/p56x_quant_extra.py\r\n"}
+,{"stream_name":"stdout","time":625.796754865,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\r\n"}
+,{"stream_name":"stdout","time":625.796850646,"data":"    for details.\r\n"}
+,{"stream_name":"stdout","time":625.796855554,"data":"    \r\n"}
+,{"stream_name":"stdout","time":625.796859087,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\r\n"}
+,{"stream_name":"stdout","time":625.796862621,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\r\n"}
+,{"stream_name":"stdout","time":625.796866256,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\r\n"}
+,{"stream_name":"stdout","time":625.796869591,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\r\n"}
+,{"stream_name":"stdout","time":625.796882883,"data":"    for details.\r\n"}
+,{"stream_name":"stdout","time":625.796885815,"data":"    \r\n"}
+,{"stream_name":"stdout","time":625.796888427,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\r\n"}
+,{"stream_name":"stdout","time":625.796892332,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:465: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.\r\n"}
+,{"stream_name":"stdout","time":625.796896739,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":625.796899433,"data":"strat 4 36\r\n"}
+,{"stream_name":"stdout","time":625.7969021,"data":"raw {\"fp32_epochs\": 2, \"fp32_ft_epochs\": 1, \"cle_error\": \"AttributeError(\\\"'NoneType' object has no attribute 'get_weights'\\\")\", \"qat_epochs\": 1, \"fp32_sr_epochs\": 2, \"qat_sr_epochs\": 1, \"params\": 11121, \"tflite_bytes\": {\"ptq\": 27336, \"ptq_c2k\": 27336, \"ptq_a16\": 32421, \"ptq_ft\": 27336, \"ptqd300_0\": 27336, \"ptqd2k_0\": 27336, \"ptqc300_0\": 27336, \"ptqc2k_0\": 27336, \"ptqcb300_0\": 27336, \"ptqcb2k_0\": 27336, \"qat\": 28312, \"ptq_sr\": 27336, \"qat_sr\": 28312}, \"fold\": 4, \"sec\": 88.9, \"maxrss_gb\": 2.09}\r\n"}
+,{"stream_name":"stdout","time":625.796908563,"data":"xong 566.8\r\n"}
+,{"stream_name":"stdout","time":6916.774551921,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774673016,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.77468658,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774690579,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.77469452,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774697961,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774701662,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774705025,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774708544,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774711807,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774715419,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774718662,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774722197,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774725382,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.77473889,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774741793,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774744847,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774747445,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774750453,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774753062,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774756222,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774763979,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.77476704,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774769699,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774772689,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774775286,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774778208,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774781284,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.\r\n"}
+,{"stream_name":"stdout","time":6916.774808877,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774811525,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\r\n"}
+,{"stream_name":"stdout","time":6916.774814669,"data":"    \r\n"}
+,{"stream_name":"stdout","time":6916.774824981,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\r\n"}
+,{"stream_name":"stdout","time":6916.774827793,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\r\n"}
+,{"stream_name":"stdout","time":6916.774830709,"data":"    \r\n"}
+,{"stream_name":"stdout","time":6916.774833214,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\r\n"}
+,{"stream_name":"stdout","time":6916.774837197,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:465: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.\r\n"}
+,{"stream_name":"stdout","time":6916.774841636,"data":"  warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":6916.774844236,"data":"strat 4 2982\r\n"}
+,{"stream_name":"stdout","time":6916.774849411,"data":"raw {\"fp32_epochs\": 30, \"fp32_ft_epochs\": 5, \"cle_error\": \"AttributeError(\\\"'NoneType' object has no attribute 'get_weights'\\\")\", \"qat_epochs\": 5, \"fp32_sr_epochs\": 30, \"qat_sr_epochs\": 4, \"params\": 11121, \"tflite_bytes\": {\"ptq\": 27336, \"ptq_c2k\": 27336, \"ptq_a16\": 32421, \"ptq_ft\": 27336, \"ptqd300_0\": 27336, \"ptqd2k_0\": 27336, \"ptqc300_0\": 27336, \"ptqc2k_0\": 27336, \"ptqcb300_0\": 27336, \"ptqcb2k_0\": 27336, \"ptqd300_1\": 27336, \"ptqd2k_1\": 27336, \"ptqc300_1\": 27336, \"ptqc2k_1\": 27336, \"ptqcb300_1\": 27336, \"ptqcb2k_1\": 27336, \"ptqd300_2\": 27336, \"ptqd2k_2\": 27336, \"ptqc300_2\": 27336, \"ptqc2k_2\": 27336, \"ptqcb300_2\": 27336, \"ptqcb2k_2\": 27336, \"ptqd300_3\": 27336, \"ptqd2k_3\": 27336, \"ptqc300_3\": 27336, \"ptqc2k_3\": 27336, \"ptqcb300_3\": 27336, \"ptqcb2k_3\": 27336, \"ptqd300_4\": 27336, \"ptqd2k_4\": 27336, \"ptqc300_4\": 27336, \"ptqc2k_4\": 27336, \"ptqcb300_4\": 27336, \"ptqcb2k_4\": 27336, \"ptqd300_5\": 27336, \"ptqd2k_5\": 27336, \"ptqc300_5\": 27336, \"ptqc2k_5\": 27336, \"ptqcb300_5\": 27336, \"ptqcb2k_5\": 27336, \"ptqd300_6\": 27336, \"ptqd2k_6\": 27336, \"ptqc300_6\": 27336, \"ptqc2k_6\": 27336, \"ptqcb300_6\": 27336, \"ptqcb2k_6\": 27336, \"ptqd300_7\": 27336, \"ptqd2k_7\": 27336, \"ptqc300_7\": 27336, \"ptqc2k_7\": 27336, \"ptqcb300_7\": 27336, \"ptqcb2k_7\": 27336, \"ptqd300_8\": 27336, \"ptqd2k_8\": 27336, \"ptqc300_8\": 27336, \"ptqc2k_8\": 27336, \"ptqcb300_8\": 27336, \"ptqcb2k_8\": 27336, \"ptqd300_9\": 27336, \"ptqd2k_9\": 27336, \"ptqc300_9\": 27336, \"ptqc2k_9\": 27336, \"ptqcb300_9\": 27336, \"ptqcb2k_9\": 27336, \"qat\": 28312, \"ptq_sr\": 27336, \"qat_sr\": 28312}, \"fold\": 4, \"sec\": 1122.0, \"maxrss_gb\": 4.34}\r\n"}
+,{"stream_name":"stdout","time":6916.774865078,"data":"xong 6280.3\r\n"}
+,{"stream_name":"stdout","time":6916.90076948,"data":"-rw-r--r-- 1 root root 110637 Dec 13 07:04 reports/p56d1_run.log\r\n"}
+,{"stream_name":"stdout","time":6916.900804995,"data":"\r\n"}
+,{"stream_name":"stdout","time":6916.900813054,"data":"reports/p56d1:\r\n"}
+,{"stream_name":"stdout","time":6916.900821894,"data":"total 2588\r\n"}
+,{"stream_name":"stdout","time":6916.900824904,"data":"drwxr-xr-x 3 root root    4096 Dec 13 07:04 .\r\n"}
+,{"stream_name":"stdout","time":6916.900827653,"data":"drwxr-xr-x 4 root root    4096 Dec 13 07:04 ..\r\n"}
+,{"stream_name":"stdout","time":6916.900830486,"data":"-rw-r--r-- 1 root root   56775 Dec 13 06:58 calib.jsonl\r\n"}
+,{"stream_name":"stdout","time":6916.900833892,"data":"-rw-r--r-- 1 root root    7929 Dec 13 07:04 fold_meta.jsonl\r\n"}
+,{"stream_name":"stdout","time":6916.900837047,"data":"drwxr-xr-x 2 root root    4096 Dec 13 05:49 models\r\n"}
+,{"stream_name":"stdout","time":6916.900839767,"data":"-rw-r--r-- 1 root root  824533 Dec 13 07:04 patient_preds_PD_vs_HC_raw.csv\r\n"}
+,{"stream_name":"stdout","time":6916.900842544,"data":"-rw-r--r-- 1 root root     876 Dec 13 07:04 run_info.json\r\n"}
+,{"stream_name":"stdout","time":6916.90084519,"data":"-rw-r--r-- 1 root root  160483 Dec 13 07:04 shift_results.csv\r\n"}
+,{"stream_name":"stdout","time":6916.900847964,"data":"-rw-r--r-- 1 root root 1574786 Dec 13 07:04 strat_sat.csv\r\n"}
+,{"stream_name":"stdout","time":6916.900850662,"data":"\r\n"}
+,{"stream_name":"stdout","time":6916.900853187,"data":"reports/p56m:\r\n"}
+,{"stream_name":"stdout","time":6916.900855809,"data":"total 8\r\n"}
+,{"stream_name":"stdout","time":6916.900858456,"data":"drwxr-xr-x 2 root root 4096 Dec 13 05:09 .\r\n"}
+,{"stream_name":"stdout","time":6916.900861161,"data":"drwxr-xr-x 4 root root 4096 Dec 13 07:04 ..\r\n"}
+,{"stream_name":"stderr","time":6920.454095459,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6920.454137749,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6920.660847043,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6920.660875131,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6921.678988445,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6921.778707073,"data":"[NbConvertApp] Writing 84507 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6925.020431373,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6925.96814734,"data":"[NbConvertApp] Writing 676634 bytes to __results__.html\n"}
+]

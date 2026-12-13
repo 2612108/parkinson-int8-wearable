@@ -1,10 +1,7 @@
-2026-12-13T14:41:01+07:00
+2026-12-13T16:45:44+07:00
 p56n0: nguynthqunhlu/parkinson-p56n0 has status "KernelWorkerStatus.COMPLETE"
-  pulled p56n0
 p56n1: nguynthqunhlu/parkinson-p56n1 has status "KernelWorkerStatus.COMPLETE"
-  pulled p56n1
 p56d0: nguynthqunhlu/parkinson-p56d0 has status "KernelWorkerStatus.COMPLETE"
-  pulled p56d0
 p56d1: nguynthqunhlu/parkinson-p56d1 has status "KernelWorkerStatus.COMPLETE"
-  pulled p56d1
-p56g0: nguynthqunhlu/parkinson-p56g0 has status "KernelWorkerStatus.RUNNING"
+p56g0: nguynthqunhlu/parkinson-p56g0 has status "KernelWorkerStatus.COMPLETE"
+  pulled p56g0
